@@ -1,0 +1,24 @@
+DNY SPORT — PROJECT WEBSITE TRẮNG / ĐỎ / ĐEN
+Bản đóng gói: 27/11/2026
+
+MỞ WEBSITE
+Nhấp đúp 01-MO-WEBSITE.html. Nếu nhận file ZIP, giải nén toàn bộ trước khi mở.
+File mở dùng đường dẫn tương đối, có thể di chuyển cả thư mục project sang máy khác.
+
+CHỈNH SỬA TRONG CODEX
+Project: DNY SPORT – Website Trắng Đỏ Đen.
+Mã nguồn nằm trong website/. Trang chủ: website/index.html.
+Màu chung: website/dny-theme-34tt.css.
+
+XEM QUA MÁY CHỦ CỤC BỘ (TÙY CHỌN)
+Nếu máy có Node.js: mở terminal trong project, chạy node tools/serve.cjs.
+Mở http://127.0.0.1:8765/; nhấn Ctrl+C ở terminal để dừng.
+
+THÀNH PHẦN
+website/: toàn bộ trang web, ảnh, CSS và JavaScript hiện tại.
+docs/PROJECT.md: hướng dẫn cấu trúc và nội dung bàn giao.
+docs/source-files.json: danh sách tệp và mã kiểm tra toàn vẹn.
+
+Một số ảnh, video, liên kết Zalo/Facebook và tiện ích ngoài cần Internet.
+Đây là demo tĩnh; việc xử lý form trên máy chủ cần được cấu hình khi đưa vào sử dụng.
+Bản đóng gói chưa được đăng đè lên demo online.
