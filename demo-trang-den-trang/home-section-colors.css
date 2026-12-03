@@ -1,0 +1,30 @@
+/* Light bands on the homepage alternate with the existing charcoal sections. */
+main :is(#gioi-thieu, #doi-tac, #san-pham),
+#dny-catalog .cat-group:nth-of-type(odd) {
+  --dny-paper: #fff;
+  --dny-soft: #f5f3f3;
+  --dny-ink: #201e20;
+  --dny-muted: #514c4d;
+  --dny-border: #d8d3d4;
+  color-scheme: light;
+  color: var(--dny-ink) !important;
+  background: #fff !important;
+}
+main :is(#gioi-thieu, #doi-tac) {
+  box-shadow: 0 0 0 100vmax #fff;
+  clip-path: inset(0 -100vmax);
+}
+main #gioi-thieu .intro-copy,
+main #san-pham > .wrap { background: transparent !important; }
+main #gioi-thieu .dny-highlights { background: #211b1d !important; }
+main #san-pham .wrap > p:not(.collection-cta) { color: #514c4d !important; }
+main #san-pham .featured .province-card,
+#dny-catalog .cat-group:nth-of-type(odd) .cat-product {
+  background: white !important;
+  color: #201e20 !important;
+  border-color: #d8d3d4 !important;
+}
+main #san-pham .province-card :is(.province-name,small),
+#dny-catalog .cat-group:nth-of-type(odd) .cat-product b { color: #211e20 !important; }
+#dny-catalog .cat-group:nth-of-type(odd) :is(header a,.cat-product span) { color: #a41f28 !important; }
+#dny-catalog .cat-group:nth-of-type(odd) header a { background: #fff !important; }
