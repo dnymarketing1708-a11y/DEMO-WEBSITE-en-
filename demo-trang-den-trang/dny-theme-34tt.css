@@ -396,3 +396,14 @@ html body .dny-policy .policy-main > section {
 .breadcrumb .glyphicon.glyphicon-link::before {
   content: none;
 }
+/* Product copy may contain legacy font colors inside the link. */
+#chitiet a[href]:not(.cta, .gs-actions a) {
+  color: #ff655f !important;
+}
+#chitiet a[href]:not(.cta, .gs-actions a) :is(font, span, strong, b, i, em, u) {
+  color: inherit !important;
+}
+#chitiet a[href]:not(.cta, .gs-actions a):is(:hover, :focus-visible) {
+  color: #ff938e !important;
+  text-decoration: underline;
+}

@@ -76,15 +76,8 @@
   if (list && !list.children.length) list.remove();
   if (code && !fields.has(labels[0])) fields.set(labels[0], code);
   if (design && !fields.has(labels[1])) fields.set(labels[1], design);
-  const options = clean(prep?.textContent);
-  if (!fields.has(labels[7])) {
-    const custom = [];
-    if (/logo/i.test(options)) custom.push('logo');
-    if (/tên đội/i.test(options)) custom.push('tên đội');
-    if (/tên (?:và |vận động viên|cầu thủ|thành viên)/i.test(options)) custom.push('tên người mặc');
-    if (/số (?:áo|in)/i.test(options)) custom.push('số áo');
-    if (custom.length) fields.set(labels[7], custom.join(', ').replace(/^./, c => c.toUpperCase()));
-  }
+  fields.set(labels[6], "In thăng hoa kỹ thuật số (Digital Sublimation Printing)");
+  fields.set(labels[7], "Màu sắc, logo, tên đội, tên và số áo");
   const category = key(document.querySelector('.breadcrumb a[href*="danh-muc-"]')?.textContent);
   const productName = [category, design || code].filter(Boolean).join(' ') || title;
   heading.textContent = 'Thông số mẫu ' + productName;
