@@ -1,5 +1,4 @@
 /* Light bands on the homepage alternate with the existing charcoal sections. */
-main :is(#gioi-thieu, #doi-tac, #san-pham),
 #dny-catalog .cat-group:nth-of-type(odd) {
   --dny-paper: #fff;
   --dny-soft: #f5f3f3;
@@ -10,21 +9,87 @@ main :is(#gioi-thieu, #doi-tac, #san-pham),
   color: var(--dny-ink) !important;
   background: #fff !important;
 }
-main :is(#gioi-thieu, #doi-tac) {
-  box-shadow: 0 0 0 100vmax #fff;
+main #gioi-thieu, main #doi-tac {
+  --dny-ink: #fff;
+  color-scheme: dark;
+  color: var(--dny-ink) !important;
+  background: #000 !important;
+  box-shadow: 0 0 0 100vmax #000;
   clip-path: inset(0 -100vmax);
 }
+main #doi-tac > :is(h2, p) { color: #fff !important; }
 main #gioi-thieu .intro-copy,
 main #san-pham > .wrap { background: transparent !important; }
 main #gioi-thieu .dny-highlights { background: #211b1d !important; }
-main #san-pham .wrap > p:not(.collection-cta) { color: #514c4d !important; }
-main #san-pham .featured .province-card,
+main #san-pham {
+  --dny-paper: #000;
+  --dny-ink: #fff;
+  --dny-muted: #e2dddd;
+  --dny-border: #393536;
+  color-scheme: dark;
+  color: #fff !important;
+  background: #000 !important;
+}
+main #san-pham .wrap > p:not(.collection-cta),
+main #san-pham .province-card small { color: var(--dny-muted) !important; }
+main #san-pham .featured .province-card {
+  color: #fff !important;
+  background: #121212 !important;
+  border-color: var(--dny-border) !important;
+}
+main #san-pham .province-card .province-name { color: #fff !important; }
 #dny-catalog .cat-group:nth-of-type(odd) .cat-product {
   background: white !important;
   color: #201e20 !important;
   border-color: #d8d3d4 !important;
 }
-main #san-pham .province-card :is(.province-name,small),
 #dny-catalog .cat-group:nth-of-type(odd) .cat-product b { color: #211e20 !important; }
 #dny-catalog .cat-group:nth-of-type(odd) :is(header a,.cat-product span) { color: #a41f28 !important; }
 #dny-catalog .cat-group:nth-of-type(odd) header a { background: #fff !important; }
+
+main #doi-tac .logo-window {
+  position: relative;
+  max-width: 1280px;
+  padding-block: clamp(12px, 2vw, 24px);
+  border-block: 1px solid #e7dada;
+}
+main #doi-tac .logo-window .logos {
+  align-items: center;
+  row-gap: 12px;
+}
+main #doi-tac .logo-window .logos img {
+  box-sizing: content-box;
+  width: auto;
+  height: auto;
+  max-width: clamp(105px, 12vw, 158px);
+  max-height: clamp(42px, 5vw, 64px);
+  padding: 10px 14px;
+  margin-inline: 7px;
+  border-radius: 14px;
+  background: #fff !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  main #doi-tac .logo-window::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 25%;
+    height: 2px;
+    pointer-events: none;
+    background: linear-gradient(90deg, transparent, #cb2721, transparent);
+    animation: dny-partner-light 4s linear infinite;
+  }
+  @keyframes dny-partner-light {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(400%); }
+  }
+}
+main #cam-ket {
+  --dny-ink: #fff;
+  background: #000 !important;
+}
+main #cam-ket .dny-service-promises article,
+main #cam-ket .dny-customer-message {
+  background: #191919 !important;
+}
